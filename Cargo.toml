@@ -1,0 +1,20 @@
+[package]
+name = "inds"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+polars = { version = "0.55.2", features = ["csv", "lazy"] }
+polars-arrow = "0.55.2"
+reqwest = "0.13.4"
+serde = "1.0.229"
+sqlx = { version = "0.9.0", features = ["postgres", "runtime-tokio"] }
+tikv-jemallocator = "0.7.0"
+tokio = "1.52.3"
+[[bin]]
+name = "centers"
+path = "src/centers.rs"
+
+[[bin]]
+name = "populations"
+path = "src/populations.rs"

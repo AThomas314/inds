@@ -1,0 +1,388 @@
+Center ID,State / UT,City,Venue Type,Venue Name,Address,Pincode
+CAT2025-001,Delhi,New Delhi (South),TCS iON Digital Zone,iON Digital Zone iDZ Mathura Road - Lab 1,"Mohan Cooperative Industrial Estate, Mathura Road, Sarita Vihar",110044
+CAT2025-002,Delhi,New Delhi (South),TCS iON Digital Zone,iON Digital Zone iDZ Mathura Road - Lab 2,"Mohan Cooperative Industrial Estate, Mathura Road, Sarita Vihar",110044
+CAT2025-003,Delhi,New Delhi (South),TCS iON Digital Zone,iON Digital Zone iDZ Mathura Road - Lab 3,"Mohan Cooperative Industrial Estate, Mathura Road, Sarita Vihar",110044
+CAT2025-004,Delhi,New Delhi (West),TCS iON Digital Zone,iON Digital Zone iDZ Mundka - Lab 1,"Main Rohtak Road, Mundka Industrial Area",110041
+CAT2025-005,Delhi,New Delhi (West),TCS iON Digital Zone,iON Digital Zone iDZ Mundka - Lab 2,"Main Rohtak Road, Mundka Industrial Area",110041
+CAT2025-006,Delhi,New Delhi (West),TCS iON Digital Zone,iON Digital Zone iDZ Mundka - Lab 3,"Main Rohtak Road, Mundka Industrial Area",110041
+CAT2025-007,Delhi,New Delhi (West),Partner Institute,Pawan Ganga Educational Complex - Lab 1,"Main Rohtak Road, Gheora",110081
+CAT2025-008,Delhi,New Delhi (West),Partner Institute,Pawan Ganga Educational Complex - Lab 2,"Main Rohtak Road, Gheora",110081
+CAT2025-009,Delhi,New Delhi (North),TCS iON Digital Zone,iON Digital Zone iDZ GT Road - Lab 1,"Khasra No. 54, Village Nangli Poona, Opp. Jain Mandir",110036
+CAT2025-010,Delhi,New Delhi (North),TCS iON Digital Zone,iON Digital Zone iDZ GT Road - Lab 2,"Khasra No. 54, Village Nangli Poona, Opp. Jain Mandir",110036
+CAT2025-011,Delhi,New Delhi (East),Partner Institute,Northern India Engineering College - Lab 1,"FC-26, Shastri Park",110053
+CAT2025-012,Delhi,New Delhi (East),Partner Institute,Northern India Engineering College - Lab 2,"FC-26, Shastri Park",110053
+CAT2025-013,Delhi,New Delhi (South West),Partner Institute,Guru Tegh Bahadur Institute of Technology - Lab 1,"G-8 Area, Rajouri Garden",110064
+CAT2025-014,Delhi,New Delhi (South West),Partner Institute,Guru Tegh Bahadur Institute of Technology - Lab 2,"G-8 Area, Rajouri Garden",110064
+CAT2025-015,Delhi,New Delhi (Central),Partner Institute,Jamia Hamdard University Computer Centre - Lab 1,"Hamdard Nagar, Near MB Road",110062
+CAT2025-016,Delhi,New Delhi (Central),Partner Institute,Jamia Hamdard University Computer Centre - Lab 2,"Hamdard Nagar, Near MB Road",110062
+CAT2025-017,Uttar Pradesh,Noida,TCS iON Digital Zone,iON Digital Zone iDZ 1 Sector 62 - Lab 1,"Plot No. A-8 & A-9, Sector 62",201309
+CAT2025-018,Uttar Pradesh,Noida,TCS iON Digital Zone,iON Digital Zone iDZ 1 Sector 62 - Lab 2,"Plot No. A-8 & A-9, Sector 62",201309
+CAT2025-019,Uttar Pradesh,Noida,TCS iON Digital Zone,iON Digital Zone iDZ 1 Sector 62 - Lab 3,"Plot No. A-8 & A-9, Sector 62",201309
+CAT2025-020,Uttar Pradesh,Noida,TCS iON Digital Zone,iON Digital Zone iDZ 2 Sector 62 - Lab 1,"C-56/22, Sector 62",201309
+CAT2025-021,Uttar Pradesh,Noida,TCS iON Digital Zone,iON Digital Zone iDZ 2 Sector 62 - Lab 2,"C-56/22, Sector 62",201309
+CAT2025-022,Uttar Pradesh,Noida,Partner Institute,JSS Academy of Technical Education - Lab 1,"C-20/1, Sector 62",201301
+CAT2025-023,Uttar Pradesh,Noida,Partner Institute,JSS Academy of Technical Education - Lab 2,"C-20/1, Sector 62",201301
+CAT2025-024,Uttar Pradesh,Greater Noida,Partner Institute,Galgotias College of Engineering & Technology - Lab 1,1 Knowledge Park II,201306
+CAT2025-025,Uttar Pradesh,Greater Noida,Partner Institute,Galgotias College of Engineering & Technology - Lab 2,1 Knowledge Park II,201306
+CAT2025-026,Uttar Pradesh,Greater Noida,Partner Institute,Noida Institute of Engineering & Technology (NIET) - Lab 1,19 Knowledge Park II,201306
+CAT2025-027,Uttar Pradesh,Greater Noida,Partner Institute,Noida Institute of Engineering & Technology (NIET) - Lab 2,19 Knowledge Park II,201306
+CAT2025-028,Uttar Pradesh,Greater Noida,Partner Institute,ITS Engineering College - Lab 1,46 Knowledge Park III,201308
+CAT2025-029,Uttar Pradesh,Greater Noida,Partner Institute,ITS Engineering College - Lab 2,46 Knowledge Park III,201308
+CAT2025-030,Uttar Pradesh,Ghaziabad,Partner Institute,ABES Engineering College - Lab 1,"19th KM Stone, Delhi-Hapur Bypass Road",201009
+CAT2025-031,Uttar Pradesh,Ghaziabad,Partner Institute,ABES Engineering College - Lab 2,"19th KM Stone, Delhi-Hapur Bypass Road",201009
+CAT2025-032,Uttar Pradesh,Ghaziabad,Partner Institute,IMS Engineering College - Lab 1,"NH-24, Adhyatmik Nagar",201015
+CAT2025-033,Uttar Pradesh,Ghaziabad,Partner Institute,IMS Engineering College - Lab 2,"NH-24, Adhyatmik Nagar",201015
+CAT2025-034,Uttar Pradesh,Ghaziabad,Partner Institute,HRIT Group of Institutions,"8th Km Stone, Delhi-Meerut Road",201003
+CAT2025-035,Haryana,Gurugram,TCS iON Digital Zone,iON Digital Zone iDZ Sector 34 - Lab 1,"DPGITM Campus, Hero Honda Chowk, NH-8",122001
+CAT2025-036,Haryana,Gurugram,TCS iON Digital Zone,iON Digital Zone iDZ Sector 34 - Lab 2,"DPGITM Campus, Hero Honda Chowk, NH-8",122001
+CAT2025-037,Haryana,Gurugram,Partner Institute,KIIT College of Engineering - Lab 1,"KIIT Campus, Sohna Road",122102
+CAT2025-038,Haryana,Gurugram,Partner Institute,KIIT College of Engineering - Lab 2,"KIIT Campus, Sohna Road",122102
+CAT2025-039,Haryana,Gurugram,Partner Institute,Gurgaon Institute of Technology & Management,Bilaspur-Tauru Road,122413
+CAT2025-040,Haryana,Faridabad,TCS iON Digital Zone,Rapid Online Testing Services iDZ - Lab 1,"Block B-1, Mohan Cooperative / Badarpur Border",121003
+CAT2025-041,Haryana,Faridabad,TCS iON Digital Zone,Rapid Online Testing Services iDZ - Lab 2,"Block B-1, Mohan Cooperative / Badarpur Border",121003
+CAT2025-042,Haryana,Faridabad,Partner Institute,Satyug Darshan Institute of Engineering,Bhupani Lalpur Road,121002
+CAT2025-043,Maharashtra,Mumbai,TCS iON Digital Zone,iON Digital Zone Powai - Lab 1,"Aurum IT Park, Opp. IIM Mumbai (NITIE), Powai",400087
+CAT2025-044,Maharashtra,Mumbai,TCS iON Digital Zone,iON Digital Zone Powai - Lab 2,"Aurum IT Park, Opp. IIM Mumbai (NITIE), Powai",400087
+CAT2025-045,Maharashtra,Mumbai,TCS iON Digital Zone,iON Digital Zone Powai - Lab 3,"Aurum IT Park, Opp. IIM Mumbai (NITIE), Powai",400087
+CAT2025-046,Maharashtra,Mumbai,TCS iON Digital Zone,iON Digital Zone Powai - Lab 4,"Aurum IT Park, Opp. IIM Mumbai (NITIE), Powai",400087
+CAT2025-047,Maharashtra,Mumbai,Partner Institute,Thakur College of Engineering & Technology - Lab 1,"Shyamnarayan Thakur Marg, Kandivali East",400101
+CAT2025-048,Maharashtra,Mumbai,Partner Institute,Thakur College of Engineering & Technology - Lab 2,"Shyamnarayan Thakur Marg, Kandivali East",400101
+CAT2025-049,Maharashtra,Mumbai,Partner Institute,Thakur College of Engineering & Technology - Lab 3,"Shyamnarayan Thakur Marg, Kandivali East",400101
+CAT2025-050,Maharashtra,Mumbai,Partner Institute,Don Bosco Institute of Technology - Lab 1,"Premier Complex, Vidyavihar West",400070
+CAT2025-051,Maharashtra,Mumbai,Partner Institute,Don Bosco Institute of Technology - Lab 2,"Premier Complex, Vidyavihar West",400070
+CAT2025-052,Maharashtra,Mumbai,Partner Institute,Xavier Institute of Engineering - Lab 1,"Opp. Raheja Hospital, Mahim West",400016
+CAT2025-053,Maharashtra,Mumbai,Partner Institute,Xavier Institute of Engineering - Lab 2,"Opp. Raheja Hospital, Mahim West",400016
+CAT2025-054,Maharashtra,Navi Mumbai,TCS iON Digital Zone,iON Digital Zone iDZ Turbhe - Lab 1,"MIDC Industrial Area, Turbhe",400705
+CAT2025-055,Maharashtra,Navi Mumbai,TCS iON Digital Zone,iON Digital Zone iDZ Turbhe - Lab 2,"MIDC Industrial Area, Turbhe",400705
+CAT2025-056,Maharashtra,Navi Mumbai,TCS iON Digital Zone,iON Digital Zone iDZ Turbhe - Lab 3,"MIDC Industrial Area, Turbhe",400705
+CAT2025-057,Maharashtra,Navi Mumbai,TCS iON Digital Zone,Reliable Business Solutions iDZ - Lab 1,"Reliable Tech Park, Cloud City Campus, Airoli",400708
+CAT2025-058,Maharashtra,Navi Mumbai,TCS iON Digital Zone,Reliable Business Solutions iDZ - Lab 2,"Reliable Tech Park, Cloud City Campus, Airoli",400708
+CAT2025-059,Maharashtra,Navi Mumbai,TCS iON Digital Zone,Reliable Business Solutions iDZ - Lab 3,"Reliable Tech Park, Cloud City Campus, Airoli",400708
+CAT2025-060,Maharashtra,Navi Mumbai,Partner Institute,Ramrao Adik Institute of Technology - Lab 1,"Sector 7, DY Patil Campus, Nerul",400706
+CAT2025-061,Maharashtra,Navi Mumbai,Partner Institute,Ramrao Adik Institute of Technology - Lab 2,"Sector 7, DY Patil Campus, Nerul",400706
+CAT2025-062,Maharashtra,Thane,Partner Institute,KC College of Engineering - Lab 1,"Mith Bunder Road, Kopri, Thane East",400603
+CAT2025-063,Maharashtra,Thane,Partner Institute,KC College of Engineering - Lab 2,"Mith Bunder Road, Kopri, Thane East",400603
+CAT2025-064,Maharashtra,Thane,Partner Institute,AP Shah Institute of Technology - Lab 1,"Survey No. 12, Hypercity Mall Road, Kasarvadavali",400615
+CAT2025-065,Maharashtra,Thane,Partner Institute,AP Shah Institute of Technology - Lab 2,"Survey No. 12, Hypercity Mall Road, Kasarvadavali",400615
+CAT2025-066,Maharashtra,Kalyan-Dombivli,Partner Institute,Shivajirao S. Jondhale College of Engineering - Lab 1,"Behind Railway Station, Dombivli East",421201
+CAT2025-067,Maharashtra,Kalyan-Dombivli,Partner Institute,Shivajirao S. Jondhale College of Engineering - Lab 2,"Behind Railway Station, Dombivli East",421201
+CAT2025-068,Maharashtra,Pune,TCS iON Digital Zone,iON Digital Zone iDZ Hadapsar - Lab 1,"Ramtekdi Industrial Area, Hadapsar",411013
+CAT2025-069,Maharashtra,Pune,TCS iON Digital Zone,iON Digital Zone iDZ Hadapsar - Lab 2,"Ramtekdi Industrial Area, Hadapsar",411013
+CAT2025-070,Maharashtra,Pune,TCS iON Digital Zone,iON Digital Zone iDZ Hadapsar - Lab 3,"Ramtekdi Industrial Area, Hadapsar",411013
+CAT2025-071,Maharashtra,Pune,TCS iON Digital Zone,Infinity iNet Solutions iDZ - Lab 1,"Zeal Education Society Campus, Vadgaon Budruk",411041
+CAT2025-072,Maharashtra,Pune,TCS iON Digital Zone,Infinity iNet Solutions iDZ - Lab 2,"Zeal Education Society Campus, Vadgaon Budruk",411041
+CAT2025-073,Maharashtra,Pune,TCS iON Digital Zone,Infinity iNet Solutions iDZ - Lab 3,"Zeal Education Society Campus, Vadgaon Budruk",411041
+CAT2025-074,Maharashtra,Pune,Partner Institute,Maharashtra Institute of Technology (MIT-WPU) - Lab 1,"Paud Road, Kothrud",411038
+CAT2025-075,Maharashtra,Pune,Partner Institute,Maharashtra Institute of Technology (MIT-WPU) - Lab 2,"Paud Road, Kothrud",411038
+CAT2025-076,Maharashtra,Pune,Partner Institute,JSPM Rajarshi Shahu College of Engineering - Lab 1,"Mumbai-Bangalore Highway, Tathawade",411033
+CAT2025-077,Maharashtra,Pune,Partner Institute,JSPM Rajarshi Shahu College of Engineering - Lab 2,"Mumbai-Bangalore Highway, Tathawade",411033
+CAT2025-078,Maharashtra,Pune,Partner Institute,DY Patil College of Engineering - Lab 1,"Sector 29, Nigdi Pradhikaran, Akurdi",411044
+CAT2025-079,Maharashtra,Pune,Partner Institute,DY Patil College of Engineering - Lab 2,"Sector 29, Nigdi Pradhikaran, Akurdi",411044
+CAT2025-080,Maharashtra,Pune,Partner Institute,Abhinav Education Society College of Engg,Narhe Campus,411041
+CAT2025-081,Maharashtra,Nagpur,TCS iON Digital Zone,iON Digital Zone iDZ Hingna - Lab 1,"MIDC Hingna Road, Near Electronic Zone",440028
+CAT2025-082,Maharashtra,Nagpur,TCS iON Digital Zone,iON Digital Zone iDZ Hingna - Lab 2,"MIDC Hingna Road, Near Electronic Zone",440028
+CAT2025-083,Maharashtra,Nagpur,TCS iON Digital Zone,iON Digital Zone iDZ Hingna - Lab 3,"MIDC Hingna Road, Near Electronic Zone",440028
+CAT2025-084,Maharashtra,Nagpur,Partner Institute,GH Raisoni College of Engineering - Lab 1,"CRPF Gate No. 3, Digdoh Hills, Hingna Road",440016
+CAT2025-085,Maharashtra,Nagpur,Partner Institute,GH Raisoni College of Engineering - Lab 2,"CRPF Gate No. 3, Digdoh Hills, Hingna Road",440016
+CAT2025-086,Maharashtra,Chhatrapati Sambhaji Nagar,TCS iON Digital Zone,iON Digital Zone Chikalthana - Lab 1,"MIDC Chikalthana, Near Airport",431006
+CAT2025-087,Maharashtra,Chhatrapati Sambhaji Nagar,TCS iON Digital Zone,iON Digital Zone Chikalthana - Lab 2,"MIDC Chikalthana, Near Airport",431006
+CAT2025-088,Maharashtra,Nashik,Partner Institute,MET Bhujbal Knowledge City - Lab 1,Adgaon,422003
+CAT2025-089,Maharashtra,Nashik,Partner Institute,MET Bhujbal Knowledge City - Lab 2,Adgaon,422003
+CAT2025-090,Maharashtra,Kolhapur,Partner Institute,KIT's College of Engineering - Lab 1,Gokul Shirgaon,416234
+CAT2025-091,Maharashtra,Kolhapur,Partner Institute,KIT's College of Engineering - Lab 2,Gokul Shirgaon,416234
+CAT2025-092,Maharashtra,Solapur,Partner Institute,Walchand Institute of Technology - Lab 1,"Seth Walchand Hirachand Marg, Ashok Chowk",413006
+CAT2025-093,Maharashtra,Solapur,Partner Institute,Walchand Institute of Technology - Lab 2,"Seth Walchand Hirachand Marg, Ashok Chowk",413006
+CAT2025-094,Maharashtra,Amravati,Partner Institute,PR Pote Patil College of Engineering,"Pote Estate, Kathora Road",444602
+CAT2025-095,Maharashtra,Nanded,Partner Institute,MGM's College of Engineering,"Near Airport Road, Nanded",431605
+CAT2025-096,Maharashtra,Jalgaon,Partner Institute,SSBT's College of Engineering & Technology,Bambhori,425001
+CAT2025-097,Maharashtra,Latur,Partner Institute,MS Bidve Engineering College,"Vaswadi, Barshi Road",413512
+CAT2025-098,Maharashtra,Ahmednagar,Partner Institute,BP Hivale Institute of Computer Studies,"CSRD Campus, Station Road",414001
+CAT2025-099,Goa,Panaji,TCS iON Digital Zone,iON Digital Zone Patto Plaza,"The Tristar, 1st Floor, EDC Complex",403001
+CAT2025-100,Goa,Margao,Partner Institute,Don Bosco College of Engineering,"Fatorda, Margao",403602
+CAT2025-101,Telangana,Hyderabad,TCS iON Digital Zone,TCS iON Digital Zone iDZ Moula Ali - Lab 1,"Moula Ali Industrial Estate, Near NFC",500040
+CAT2025-102,Telangana,Hyderabad,TCS iON Digital Zone,TCS iON Digital Zone iDZ Moula Ali - Lab 2,"Moula Ali Industrial Estate, Near NFC",500040
+CAT2025-103,Telangana,Hyderabad,TCS iON Digital Zone,TCS iON Digital Zone iDZ Moula Ali - Lab 3,"Moula Ali Industrial Estate, Near NFC",500040
+CAT2025-104,Telangana,Hyderabad,TCS iON Digital Zone,TCS iON Digital Zone iDZ Moula Ali - Lab 4,"Moula Ali Industrial Estate, Near NFC",500040
+CAT2025-105,Telangana,Hyderabad,TCS iON Digital Zone,iON Digital Zone TechSpine LB Nagar - Lab 1,"Aishwarya Building, Main Road LB Nagar",500074
+CAT2025-106,Telangana,Hyderabad,TCS iON Digital Zone,iON Digital Zone TechSpine LB Nagar - Lab 2,"Aishwarya Building, Main Road LB Nagar",500074
+CAT2025-107,Telangana,Hyderabad,TCS iON Digital Zone,iON Digital Zone TechSpine LB Nagar - Lab 3,"Aishwarya Building, Main Road LB Nagar",500074
+CAT2025-108,Telangana,Hyderabad,TCS iON Digital Zone,iON Digital Zone Hayathnagar - Lab 1,"Arunodaya Nagar, Hayathnagar",501505
+CAT2025-109,Telangana,Hyderabad,TCS iON Digital Zone,iON Digital Zone Hayathnagar - Lab 2,"Arunodaya Nagar, Hayathnagar",501505
+CAT2025-110,Telangana,Hyderabad,TCS iON Digital Zone,iON Digital Zone Hayathnagar - Lab 3,"Arunodaya Nagar, Hayathnagar",501505
+CAT2025-111,Telangana,Hyderabad,TCS iON Digital Zone,iON Digital Zone Old Alwal - Lab 1,"Secunderabad, Old Alwal",500010
+CAT2025-112,Telangana,Hyderabad,TCS iON Digital Zone,iON Digital Zone Old Alwal - Lab 2,"Secunderabad, Old Alwal",500010
+CAT2025-113,Telangana,Hyderabad,Partner Institute,Vignana Bharathi Institute of Technology - Lab 1,"Aushapur, Ghatkesar",501301
+CAT2025-114,Telangana,Hyderabad,Partner Institute,Vignana Bharathi Institute of Technology - Lab 2,"Aushapur, Ghatkesar",501301
+CAT2025-115,Telangana,Hyderabad,Partner Institute,Malla Reddy Engineering College - Lab 1,"Maisammaguda, Dhulapally, Secunderabad",500100
+CAT2025-116,Telangana,Hyderabad,Partner Institute,Malla Reddy Engineering College - Lab 2,"Maisammaguda, Dhulapally, Secunderabad",500100
+CAT2025-117,Telangana,Hyderabad,Partner Institute,Guru Nanak Institutions Technical Campus - Lab 1,"Ibrahimpatnam, RR District",501506
+CAT2025-118,Telangana,Hyderabad,Partner Institute,Guru Nanak Institutions Technical Campus - Lab 2,"Ibrahimpatnam, RR District",501506
+CAT2025-119,Telangana,Warangal,Partner Institute,Kakatiya Institute of Technology & Science - Lab 1,"Yerragattu Hillock, Bheemaram",506015
+CAT2025-120,Telangana,Warangal,Partner Institute,Kakatiya Institute of Technology & Science - Lab 2,"Yerragattu Hillock, Bheemaram",506015
+CAT2025-121,Telangana,Karimnagar,Partner Institute,Jyothishmathi Institute of Technology,Ramakrishna Colony,505481
+CAT2025-122,Telangana,Khammam,Partner Institute,Swarna Bharathi Institute of Science & Tech,Pakabanda Bazar,507002
+CAT2025-123,Andhra Pradesh,Visakhapatnam,TCS iON Digital Zone,iON Digital Zone Pendurthi - Lab 1,"Chinamushidiwada, Beside NRI College",531173
+CAT2025-124,Andhra Pradesh,Visakhapatnam,TCS iON Digital Zone,iON Digital Zone Pendurthi - Lab 2,"Chinamushidiwada, Beside NRI College",531173
+CAT2025-125,Andhra Pradesh,Visakhapatnam,Partner Institute,ANITS (Anil Neerukonda Institute) - Lab 1,"Sangivalasa, Bheemunipatnam",531162
+CAT2025-126,Andhra Pradesh,Visakhapatnam,Partner Institute,ANITS (Anil Neerukonda Institute) - Lab 2,"Sangivalasa, Bheemunipatnam",531162
+CAT2025-127,Andhra Pradesh,Vijayawada,TCS iON Digital Zone,iON Digital Zone Patamata - Lab 1,"Krishna Towers, Donka Road",520010
+CAT2025-128,Andhra Pradesh,Vijayawada,TCS iON Digital Zone,iON Digital Zone Patamata - Lab 2,"Krishna Towers, Donka Road",520010
+CAT2025-129,Andhra Pradesh,Vijayawada,Partner Institute,VR Siddhartha Engineering College - Lab 1,Kanuru,520007
+CAT2025-130,Andhra Pradesh,Vijayawada,Partner Institute,VR Siddhartha Engineering College - Lab 2,Kanuru,520007
+CAT2025-131,Andhra Pradesh,Guntur,TCS iON Digital Zone,iON Digital Zone Perecherla - Lab 1,Perecherla Junction,522009
+CAT2025-132,Andhra Pradesh,Guntur,TCS iON Digital Zone,iON Digital Zone Perecherla - Lab 2,Perecherla Junction,522009
+CAT2025-133,Andhra Pradesh,Tirupati,Partner Institute,Sree Vidyanikethan Engineering College - Lab 1,"Sree Sainath Nagar, A.Rangampet",517102
+CAT2025-134,Andhra Pradesh,Tirupati,Partner Institute,Sree Vidyanikethan Engineering College - Lab 2,"Sree Sainath Nagar, A.Rangampet",517102
+CAT2025-135,Andhra Pradesh,Nellore,Partner Institute,Narayana Engineering College,"Narayana Avenue, Chinthareddypalem",524004
+CAT2025-136,Andhra Pradesh,Kakinada,Partner Institute,Ideal Institute of Technology,Vidyut Nagar,533003
+CAT2025-137,Andhra Pradesh,Rajahmundry,Partner Institute,GIET Engineering College,"NH-16, Rajanagaram",533296
+CAT2025-138,Karnataka,Bengaluru,TCS iON Digital Zone,TCS iON Digital Zone Whitefield - Lab 1,"Pattandur Agrahara, ITPL Main Road",560066
+CAT2025-139,Karnataka,Bengaluru,TCS iON Digital Zone,TCS iON Digital Zone Whitefield - Lab 2,"Pattandur Agrahara, ITPL Main Road",560066
+CAT2025-140,Karnataka,Bengaluru,TCS iON Digital Zone,TCS iON Digital Zone Whitefield - Lab 3,"Pattandur Agrahara, ITPL Main Road",560066
+CAT2025-141,Karnataka,Bengaluru,TCS iON Digital Zone,TCS iON Digital Zone Whitefield - Lab 4,"Pattandur Agrahara, ITPL Main Road",560066
+CAT2025-142,Karnataka,Bengaluru,TCS iON Digital Zone,iON Digital Zone Peenya - Lab 1,"Peenya Industrial Area, Phase 1",560058
+CAT2025-143,Karnataka,Bengaluru,TCS iON Digital Zone,iON Digital Zone Peenya - Lab 2,"Peenya Industrial Area, Phase 1",560058
+CAT2025-144,Karnataka,Bengaluru,TCS iON Digital Zone,iON Digital Zone Peenya - Lab 3,"Peenya Industrial Area, Phase 1",560058
+CAT2025-145,Karnataka,Bengaluru,Partner Institute,Oxford College of Engineering - Lab 1,"Hosur Road, Bommanahalli",560068
+CAT2025-146,Karnataka,Bengaluru,Partner Institute,Oxford College of Engineering - Lab 2,"Hosur Road, Bommanahalli",560068
+CAT2025-147,Karnataka,Bengaluru,Partner Institute,Oxford College of Engineering - Lab 3,"Hosur Road, Bommanahalli",560068
+CAT2025-148,Karnataka,Bengaluru,Partner Institute,BMS Institute of Technology - Lab 1,"Doddaballapur Road, Yelahanka",560064
+CAT2025-149,Karnataka,Bengaluru,Partner Institute,BMS Institute of Technology - Lab 2,"Doddaballapur Road, Yelahanka",560064
+CAT2025-150,Karnataka,Bengaluru,Partner Institute,SJB Institute of Technology - Lab 1,"BGS Health & Education City, Kengeri",560060
+CAT2025-151,Karnataka,Bengaluru,Partner Institute,SJB Institute of Technology - Lab 2,"BGS Health & Education City, Kengeri",560060
+CAT2025-152,Karnataka,Bengaluru,Partner Institute,PES Institute of Technology South Campus - Lab 1,"Hosur Road, Electronic City",560100
+CAT2025-153,Karnataka,Bengaluru,Partner Institute,PES Institute of Technology South Campus - Lab 2,"Hosur Road, Electronic City",560100
+CAT2025-154,Karnataka,Bengaluru,Partner Institute,Dayananda Sagar College of Engineering - Lab 1,"Shavige Malleshwara Hills, Banashankari",560078
+CAT2025-155,Karnataka,Bengaluru,Partner Institute,Dayananda Sagar College of Engineering - Lab 2,"Shavige Malleshwara Hills, Banashankari",560078
+CAT2025-156,Karnataka,Mysuru,Partner Institute,Vidyavardhaka College of Engineering - Lab 1,Gokulam 3rd Stage,570002
+CAT2025-157,Karnataka,Mysuru,Partner Institute,Vidyavardhaka College of Engineering - Lab 2,Gokulam 3rd Stage,570002
+CAT2025-158,Karnataka,Mangaluru,Partner Institute,Sahyadri College of Engineering & Management - Lab 1,Adyar,575007
+CAT2025-159,Karnataka,Mangaluru,Partner Institute,Sahyadri College of Engineering & Management - Lab 2,Adyar,575007
+CAT2025-160,Karnataka,Udupi,TCS iON Digital Zone,iON Digital Zone Manipal - Lab 1,"Milk Dairy Road, Manipal",576104
+CAT2025-161,Karnataka,Udupi,TCS iON Digital Zone,iON Digital Zone Manipal - Lab 2,"Milk Dairy Road, Manipal",576104
+CAT2025-162,Karnataka,Belagavi,Partner Institute,KLS Gogte Institute of Technology - Lab 1,Udyambag,590008
+CAT2025-163,Karnataka,Belagavi,Partner Institute,KLS Gogte Institute of Technology - Lab 2,Udyambag,590008
+CAT2025-164,Karnataka,Hubballi-Dharwad,Partner Institute,KLE Technological University - Lab 1,"Vidyanagar, Hubballi",580031
+CAT2025-165,Karnataka,Hubballi-Dharwad,Partner Institute,KLE Technological University - Lab 2,"Vidyanagar, Hubballi",580031
+CAT2025-166,Karnataka,Shivamogga,Partner Institute,JNN College of Engineering,Savalanga Road,577204
+CAT2025-167,Karnataka,Kalaburagi,Partner Institute,PDA College of Engineering,Aiwan-E-Shahi Area,585102
+CAT2025-168,Tamil Nadu,Chennai,TCS iON Digital Zone,TCS iON Digital Zone Ambattur - Lab 1,Ambattur Industrial Estate,600058
+CAT2025-169,Tamil Nadu,Chennai,TCS iON Digital Zone,TCS iON Digital Zone Ambattur - Lab 2,Ambattur Industrial Estate,600058
+CAT2025-170,Tamil Nadu,Chennai,TCS iON Digital Zone,TCS iON Digital Zone Ambattur - Lab 3,Ambattur Industrial Estate,600058
+CAT2025-171,Tamil Nadu,Chennai,TCS iON Digital Zone,TCS iON Digital Zone Ambattur - Lab 4,Ambattur Industrial Estate,600058
+CAT2025-172,Tamil Nadu,Chennai,TCS iON Digital Zone,iON Digital Zone Kovilambakkam - Lab 1,"Radial Road, Kovilambakkam",600117
+CAT2025-173,Tamil Nadu,Chennai,TCS iON Digital Zone,iON Digital Zone Kovilambakkam - Lab 2,"Radial Road, Kovilambakkam",600117
+CAT2025-174,Tamil Nadu,Chennai,TCS iON Digital Zone,iON Digital Zone Kovilambakkam - Lab 3,"Radial Road, Kovilambakkam",600117
+CAT2025-175,Tamil Nadu,Chennai,TCS iON Digital Zone,iON Digital Zone Kundrathur - Lab 1,Kundrathur Main Road,600069
+CAT2025-176,Tamil Nadu,Chennai,TCS iON Digital Zone,iON Digital Zone Kundrathur - Lab 2,Kundrathur Main Road,600069
+CAT2025-177,Tamil Nadu,Chennai,TCS iON Digital Zone,iON Digital Zone Kundrathur - Lab 3,Kundrathur Main Road,600069
+CAT2025-178,Tamil Nadu,Chennai,TCS iON Digital Zone,iON Digital Zone Manimangalam - Lab 1,Sriperumbudur Taluk,601301
+CAT2025-179,Tamil Nadu,Chennai,TCS iON Digital Zone,iON Digital Zone Manimangalam - Lab 2,Sriperumbudur Taluk,601301
+CAT2025-180,Tamil Nadu,Chennai,Partner Institute,Vel Tech High Tech Engineering College - Lab 1,"Avadi-Vel Tech Road, Avadi",600062
+CAT2025-181,Tamil Nadu,Chennai,Partner Institute,Vel Tech High Tech Engineering College - Lab 2,"Avadi-Vel Tech Road, Avadi",600062
+CAT2025-182,Tamil Nadu,Coimbatore,TCS iON Digital Zone,iON Digital Zone Thondamuthur - Lab 1,Thondamuthur Road,641109
+CAT2025-183,Tamil Nadu,Coimbatore,TCS iON Digital Zone,iON Digital Zone Thondamuthur - Lab 2,Thondamuthur Road,641109
+CAT2025-184,Tamil Nadu,Coimbatore,Partner Institute,Sri Ramakrishna Engineering College - Lab 1,Vattamalaipalayam,641022
+CAT2025-185,Tamil Nadu,Coimbatore,Partner Institute,Sri Ramakrishna Engineering College - Lab 2,Vattamalaipalayam,641022
+CAT2025-186,Tamil Nadu,Madurai,TCS iON Digital Zone,iON Digital Zone Kidaripatti - Lab 1,"Melur Taluk, Kidaripatti",625106
+CAT2025-187,Tamil Nadu,Madurai,TCS iON Digital Zone,iON Digital Zone Kidaripatti - Lab 2,"Melur Taluk, Kidaripatti",625106
+CAT2025-188,Tamil Nadu,Tiruchirappalli,Partner Institute,Saranathan College of Engineering - Lab 1,"Venkateswara Nagar, Panjappur",620012
+CAT2025-189,Tamil Nadu,Tiruchirappalli,Partner Institute,Saranathan College of Engineering - Lab 2,"Venkateswara Nagar, Panjappur",620012
+CAT2025-190,Tamil Nadu,Salem,Partner Institute,Sona College of Technology - Lab 1,"Sona Nagar, Suramangalam",636005
+CAT2025-191,Tamil Nadu,Salem,Partner Institute,Sona College of Technology - Lab 2,"Sona Nagar, Suramangalam",636005
+CAT2025-192,Tamil Nadu,Vellore,Partner Institute,Thanthai Periyar Government Institute of Tech,Bagayam,632002
+CAT2025-193,Tamil Nadu,Tirunelveli,Partner Institute,National Engineering College,"K.R. Nagar, Kovilpatti",628503
+CAT2025-194,Puducherry,Puducherry,Partner Institute,Christ Institute of Technology,Ramanathapuram,605502
+CAT2025-195,Puducherry,Puducherry,Partner Institute,Manakula Vinayagar Institute of Tech,Kalitheerthalkuppam,605107
+CAT2025-196,Kerala,Ernakulam / Kochi,TCS iON Digital Zone,iON Digital Zone Aluva - Lab 1,"Bank Junction, Substation Road, Aluva",683101
+CAT2025-197,Kerala,Ernakulam / Kochi,TCS iON Digital Zone,iON Digital Zone Aluva - Lab 2,"Bank Junction, Substation Road, Aluva",683101
+CAT2025-198,Kerala,Ernakulam / Kochi,Partner Institute,Federal Institute of Science and Technology (FISAT) - Lab 1,"Hormis Nagar, Mookkannoor",683577
+CAT2025-199,Kerala,Ernakulam / Kochi,Partner Institute,Federal Institute of Science and Technology (FISAT) - Lab 2,"Hormis Nagar, Mookkannoor",683577
+CAT2025-200,Kerala,Thiruvananthapuram,TCS iON Digital Zone,iON Digital Zone Kazhakkoottam - Lab 1,"Near Techno Park, Kazhakkoottam",695581
+CAT2025-201,Kerala,Thiruvananthapuram,TCS iON Digital Zone,iON Digital Zone Kazhakkoottam - Lab 2,"Near Techno Park, Kazhakkoottam",695581
+CAT2025-202,Kerala,Kozhikode,Partner Institute,KMCT College of Engineering - Lab 1,"Kalanthode, Manassery",673601
+CAT2025-203,Kerala,Kozhikode,Partner Institute,KMCT College of Engineering - Lab 2,"Kalanthode, Manassery",673601
+CAT2025-204,Kerala,Thrissur,Partner Institute,IES College of Engineering,Chittilappilly,680551
+CAT2025-205,Kerala,Kannur,Partner Institute,Vimal Jyothi Engineering College,Chemperi,670632
+CAT2025-206,Kerala,Kottayam,Partner Institute,Saintgits College of Engineering,"Kottukulam Hills, Pathamuttam",686532
+CAT2025-207,Kerala,Kollam,Partner Institute,TKM Institute of Technology,"Karuvelil, Musaliar Hills",691505
+CAT2025-208,West Bengal,Kolkata,TCS iON Digital Zone,iON Digital Zone Behala - Lab 1,"MKB College Campus, DH Road, Behala",700034
+CAT2025-209,West Bengal,Kolkata,TCS iON Digital Zone,iON Digital Zone Behala - Lab 2,"MKB College Campus, DH Road, Behala",700034
+CAT2025-210,West Bengal,Kolkata,TCS iON Digital Zone,iON Digital Zone Behala - Lab 3,"MKB College Campus, DH Road, Behala",700034
+CAT2025-211,West Bengal,Kolkata,Partner Institute,Techno International New Town - Lab 1,"Block RD-04, Action Area 1B, New Town",700156
+CAT2025-212,West Bengal,Kolkata,Partner Institute,Techno International New Town - Lab 2,"Block RD-04, Action Area 1B, New Town",700156
+CAT2025-213,West Bengal,Kolkata,Partner Institute,Techno International New Town - Lab 3,"Block RD-04, Action Area 1B, New Town",700156
+CAT2025-214,West Bengal,Kolkata,Partner Institute,Techno India Main Campus - Lab 1,"EM-4/1, Salt Lake Sector V",700091
+CAT2025-215,West Bengal,Kolkata,Partner Institute,Techno India Main Campus - Lab 2,"EM-4/1, Salt Lake Sector V",700091
+CAT2025-216,West Bengal,Kolkata,Partner Institute,BP Poddar Institute of Management & Tech - Lab 1,"Poddar Vihar, VIP Road",700052
+CAT2025-217,West Bengal,Kolkata,Partner Institute,BP Poddar Institute of Management & Tech - Lab 2,"Poddar Vihar, VIP Road",700052
+CAT2025-218,West Bengal,Howrah,Partner Institute,MCKV Institute of Engineering - Lab 1,"243 GT Road North, Liluah",711204
+CAT2025-219,West Bengal,Howrah,Partner Institute,MCKV Institute of Engineering - Lab 2,"243 GT Road North, Liluah",711204
+CAT2025-220,West Bengal,Asansol-Durgapur,Partner Institute,Asansol Engineering College - Lab 1,"Vivekanand Sarani, Kanyapur",713305
+CAT2025-221,West Bengal,Asansol-Durgapur,Partner Institute,Asansol Engineering College - Lab 2,"Vivekanand Sarani, Kanyapur",713305
+CAT2025-222,West Bengal,Siliguri,Partner Institute,Siliguri Institute of Technology - Lab 1,Sukna,734009
+CAT2025-223,West Bengal,Siliguri,Partner Institute,Siliguri Institute of Technology - Lab 2,Sukna,734009
+CAT2025-224,West Bengal,Kalyani-Hooghly,Partner Institute,JIS College of Engineering,"Block A, Phase III, Kalyani",741235
+CAT2025-225,Bihar,Patna,TCS iON Digital Zone,iON Digital Zone Sandalpur - Lab 1,"Kumhrar, Sandalpur Road",800006
+CAT2025-226,Bihar,Patna,TCS iON Digital Zone,iON Digital Zone Sandalpur - Lab 2,"Kumhrar, Sandalpur Road",800006
+CAT2025-227,Bihar,Patna,TCS iON Digital Zone,iON Digital Zone Patliputra - Lab 1,Patliputra Industrial Estate,800013
+CAT2025-228,Bihar,Patna,TCS iON Digital Zone,iON Digital Zone Patliputra - Lab 2,Patliputra Industrial Estate,800013
+CAT2025-229,Bihar,Patna,TCS iON Digital Zone,iON Digital Zone Jalalpur - Lab 1,"Canal Road, Jalalpur",801503
+CAT2025-230,Bihar,Patna,TCS iON Digital Zone,iON Digital Zone Jalalpur - Lab 2,"Canal Road, Jalalpur",801503
+CAT2025-231,Bihar,Muzaffarpur,Partner Institute,Muzaffarpur Institute of Technology,MIT Campus,842003
+CAT2025-232,Bihar,Gaya,Partner Institute,Gaya College of Engineering,"Sri Krishna Nagar, Via Buniyadganj",823003
+CAT2025-233,Bihar,Bhagalpur,Partner Institute,BCE Bhagalpur Campus,Sabour,813210
+CAT2025-234,Jharkhand,Ranchi,Partner Institute,Cambridge Institute of Technology - Lab 1,Tatisilwai,835103
+CAT2025-235,Jharkhand,Ranchi,Partner Institute,Cambridge Institute of Technology - Lab 2,Tatisilwai,835103
+CAT2025-236,Jharkhand,Jamshedpur,Partner Institute,Arka Jain University - Lab 1,"Opp. Kerala Public School, Gamharia",832108
+CAT2025-237,Jharkhand,Jamshedpur,Partner Institute,Arka Jain University - Lab 2,"Opp. Kerala Public School, Gamharia",832108
+CAT2025-238,Jharkhand,Dhanbad,Partner Institute,KK College of Engineering and Management,Nawayadih,828109
+CAT2025-239,Jharkhand,Bokaro,Partner Institute,Bokaro Institute of Technology,Bokaro Steel City,827010
+CAT2025-240,Odisha,Bhubaneswar,TCS iON Digital Zone,iON Digital Zone Patia - Lab 1,"Near KIIT Campus, Patia",751024
+CAT2025-241,Odisha,Bhubaneswar,TCS iON Digital Zone,iON Digital Zone Patia - Lab 2,"Near KIIT Campus, Patia",751024
+CAT2025-242,Odisha,Bhubaneswar,TCS iON Digital Zone,iON Digital Zone Patia - Lab 3,"Near KIIT Campus, Patia",751024
+CAT2025-243,Odisha,Bhubaneswar,Partner Institute,Trident Academy of Technology - Lab 1,"F-2, Chandaka Industrial Estate",751024
+CAT2025-244,Odisha,Bhubaneswar,Partner Institute,Trident Academy of Technology - Lab 2,"F-2, Chandaka Industrial Estate",751024
+CAT2025-245,Odisha,Cuttack,Partner Institute,DRIEMS University Campus - Lab 1,"Tangi, Cuttack",754022
+CAT2025-246,Odisha,Cuttack,Partner Institute,DRIEMS University Campus - Lab 2,"Tangi, Cuttack",754022
+CAT2025-247,Odisha,Berhampur,TCS iON Digital Zone,iON Digital Zone Khallikote,Near Khallikote College,760001
+CAT2025-248,Odisha,Sambalpur,Partner Institute,Silicon Institute of Technology,Sason,768200
+CAT2025-249,Odisha,Rourkela,Partner Institute,Rourkela Institute of Management Studies,Chhend Colony,769015
+CAT2025-250,Assam,Guwahati,TCS iON Digital Zone,iON Digital Zone Borjhar - Lab 1,"VIP Road, Opp. St. Claret School",781015
+CAT2025-251,Assam,Guwahati,TCS iON Digital Zone,iON Digital Zone Borjhar - Lab 2,"VIP Road, Opp. St. Claret School",781015
+CAT2025-252,Assam,Guwahati,Partner Institute,Girijananda Chowdhury Institute (GIMT) - Lab 1,Azara,781017
+CAT2025-253,Assam,Guwahati,Partner Institute,Girijananda Chowdhury Institute (GIMT) - Lab 2,Azara,781017
+CAT2025-254,Assam,Silchar,Partner Institute,Triguna Sen School of Technology,"Assam University Campus, Dargakona",788011
+CAT2025-255,Assam,Dibrugarh,Partner Institute,Dibrugarh University Institute of Engg,Rajabheta,786004
+CAT2025-256,Meghalaya,Shillong,Partner Institute,Martin Luther Christian University,"Dongktieh, Nongrah",793011
+CAT2025-257,Tripura,Agartala,Partner Institute,Techno College Agartala,Maheshkhola,799004
+CAT2025-258,Manipur,Imphal,Partner Institute,Manipur Institute of Technology,Takyelpat,795001
+CAT2025-259,Mizoram,Aizawl,Partner Institute,NIT Mizoram Campus,Chaltlang,796012
+CAT2025-260,Nagaland,Kohima,Partner Institute,Nagaland University Kohima Campus,Meriema,797004
+CAT2025-261,Arunachal Pradesh,Itanagar / Naharlagun,TCS iON Digital Zone,iON Digital Zone Naharlagun,"Model A-Sector, Opp. Canara Bank",791110
+CAT2025-262,Uttar Pradesh,Lucknow,TCS iON Digital Zone,iON Digital Zone Chinhat - Lab 1,"Deva Road, Industrial Area",226028
+CAT2025-263,Uttar Pradesh,Lucknow,TCS iON Digital Zone,iON Digital Zone Chinhat - Lab 2,"Deva Road, Industrial Area",226028
+CAT2025-264,Uttar Pradesh,Lucknow,TCS iON Digital Zone,iON Digital Zone Chinhat - Lab 3,"Deva Road, Industrial Area",226028
+CAT2025-265,Uttar Pradesh,Lucknow,Partner Institute,Bansal Institute of Engineering & Technology - Lab 1,"NH-24, Sitapur Road",226021
+CAT2025-266,Uttar Pradesh,Lucknow,Partner Institute,Bansal Institute of Engineering & Technology - Lab 2,"NH-24, Sitapur Road",226021
+CAT2025-267,Uttar Pradesh,Lucknow,Partner Institute,Babu Banarasi Das University (BBDNIIT) - Lab 1,Faizabad Road,226028
+CAT2025-268,Uttar Pradesh,Lucknow,Partner Institute,Babu Banarasi Das University (BBDNIIT) - Lab 2,Faizabad Road,226028
+CAT2025-269,Uttar Pradesh,Kanpur,Partner Institute,Pranveer Singh Institute of Technology (PSIT) - Lab 1,"NH-2, Kanpur-Agra Highway, Bhauti",208020
+CAT2025-270,Uttar Pradesh,Kanpur,Partner Institute,Pranveer Singh Institute of Technology (PSIT) - Lab 2,"NH-2, Kanpur-Agra Highway, Bhauti",208020
+CAT2025-271,Uttar Pradesh,Kanpur,Partner Institute,Pranveer Singh Institute of Technology (PSIT) - Lab 3,"NH-2, Kanpur-Agra Highway, Bhauti",208020
+CAT2025-272,Uttar Pradesh,Kanpur,Partner Institute,Rama Institute of Technology - Lab 1,"NH-2, Rooma",208007
+CAT2025-273,Uttar Pradesh,Kanpur,Partner Institute,Rama Institute of Technology - Lab 2,"NH-2, Rooma",208007
+CAT2025-274,Uttar Pradesh,Prayagraj,Partner Institute,United College of Engineering & Research - Lab 1,"UPSIDC Industrial Area, Naini",211010
+CAT2025-275,Uttar Pradesh,Prayagraj,Partner Institute,United College of Engineering & Research - Lab 2,"UPSIDC Industrial Area, Naini",211010
+CAT2025-276,Uttar Pradesh,Prayagraj,Partner Institute,Shambhunath Institute of Engineering - Lab 1,Jhalwa,211015
+CAT2025-277,Uttar Pradesh,Prayagraj,Partner Institute,Shambhunath Institute of Engineering - Lab 2,Jhalwa,211015
+CAT2025-278,Uttar Pradesh,Varanasi,Partner Institute,Microtek College of Management & Tech - Lab 1,Maldahiya,221002
+CAT2025-279,Uttar Pradesh,Varanasi,Partner Institute,Microtek College of Management & Tech - Lab 2,Maldahiya,221002
+CAT2025-280,Uttar Pradesh,Varanasi,Partner Institute,Kashi Institute of Technology - Lab 1,Mirzamurad,221307
+CAT2025-281,Uttar Pradesh,Varanasi,Partner Institute,Kashi Institute of Technology - Lab 2,Mirzamurad,221307
+CAT2025-282,Uttar Pradesh,Agra,Partner Institute,Anand Engineering College - Lab 1,"KM 26, Agra-Delhi Highway, Keetham",282007
+CAT2025-283,Uttar Pradesh,Agra,Partner Institute,Anand Engineering College - Lab 2,"KM 26, Agra-Delhi Highway, Keetham",282007
+CAT2025-284,Uttar Pradesh,Bareilly,Partner Institute,Invertis University - Lab 1,"Invertis Village, Bareilly-Lucknow NH-24",243123
+CAT2025-285,Uttar Pradesh,Bareilly,Partner Institute,Invertis University - Lab 2,"Invertis Village, Bareilly-Lucknow NH-24",243123
+CAT2025-286,Uttar Pradesh,Gorakhpur,Partner Institute,Buddha Institute of Technology - Lab 1,"CL-1, Sector 7, GIDA",273209
+CAT2025-287,Uttar Pradesh,Gorakhpur,Partner Institute,Buddha Institute of Technology - Lab 2,"CL-1, Sector 7, GIDA",273209
+CAT2025-288,Uttar Pradesh,Meerut,TCS iON Digital Zone,iON Digital Zone Green Park - Lab 1,Delhi Road,250002
+CAT2025-289,Uttar Pradesh,Meerut,TCS iON Digital Zone,iON Digital Zone Green Park - Lab 2,Delhi Road,250002
+CAT2025-290,Uttar Pradesh,Aligarh,Partner Institute,Aligarh College of Engineering & Technology,Mathura Road,202001
+CAT2025-291,Uttar Pradesh,Jhansi,Partner Institute,SR Group of Institutions,"Ambabab, Gwalior Road",284003
+CAT2025-292,Uttar Pradesh,Moradabad,Partner Institute,Moradabad Institute of Technology,Ram Ganga Vihar Phase 2,244001
+CAT2025-293,Rajasthan,Jaipur,Partner Institute,Sri Balaji College of Engineering & Tech - Lab 1,"Benad Road, Near Dadi Ka Phatak",302013
+CAT2025-294,Rajasthan,Jaipur,Partner Institute,Sri Balaji College of Engineering & Tech - Lab 2,"Benad Road, Near Dadi Ka Phatak",302013
+CAT2025-295,Rajasthan,Jaipur,Partner Institute,Sri Balaji College of Engineering & Tech - Lab 3,"Benad Road, Near Dadi Ka Phatak",302013
+CAT2025-296,Rajasthan,Jaipur,Partner Institute,Arya College of Engineering & IT - Lab 1,"SP-42, RIICO Industrial Area, Kukas",302028
+CAT2025-297,Rajasthan,Jaipur,Partner Institute,Arya College of Engineering & IT - Lab 2,"SP-42, RIICO Industrial Area, Kukas",302028
+CAT2025-298,Rajasthan,Jaipur,Partner Institute,Anand International College of Engineering - Lab 1,"Agra Road, Kanota",303012
+CAT2025-299,Rajasthan,Jaipur,Partner Institute,Anand International College of Engineering - Lab 2,"Agra Road, Kanota",303012
+CAT2025-300,Rajasthan,Jodhpur,Partner Institute,Vyas Institute of Engineering & Technology - Lab 1,Kudi Bhagtasani Housing Board,342005
+CAT2025-301,Rajasthan,Jodhpur,Partner Institute,Vyas Institute of Engineering & Technology - Lab 2,Kudi Bhagtasani Housing Board,342005
+CAT2025-302,Rajasthan,Udaipur,Partner Institute,Techno India NJR Institute of Technology - Lab 1,Bhuwana,313003
+CAT2025-303,Rajasthan,Udaipur,Partner Institute,Techno India NJR Institute of Technology - Lab 2,Bhuwana,313003
+CAT2025-304,Rajasthan,Kota,Partner Institute,Maharishi Arvind International Institute - Lab 1,Ranpur Industrial Area,324005
+CAT2025-305,Rajasthan,Kota,Partner Institute,Maharishi Arvind International Institute - Lab 2,Ranpur Industrial Area,324005
+CAT2025-306,Rajasthan,Bikaner,Partner Institute,Marudhar Engineering College,Raisar,334001
+CAT2025-307,Rajasthan,Ajmer,Partner Institute,Government Engineering College Ajmer,Badliya Circle,305002
+CAT2025-308,Rajasthan,Sikar,Partner Institute,Sobhasaria Group of Institutions,"NH-52, Gokulpura",332001
+CAT2025-309,Chandigarh,Chandigarh / Mohali,Partner Institute,Chandigarh Group of Colleges (CGC) - Lab 1,"Landran, Mohali",140307
+CAT2025-310,Chandigarh,Chandigarh / Mohali,Partner Institute,Chandigarh Group of Colleges (CGC) - Lab 2,"Landran, Mohali",140307
+CAT2025-311,Chandigarh,Chandigarh / Mohali,Partner Institute,Chandigarh Group of Colleges (CGC) - Lab 3,"Landran, Mohali",140307
+CAT2025-312,Punjab,Mohali,Partner Institute,Rayat Bahra University - Lab 1,"Chandigarh-Ropar NH-205, Sahauran",140104
+CAT2025-313,Punjab,Mohali,Partner Institute,Rayat Bahra University - Lab 2,"Chandigarh-Ropar NH-205, Sahauran",140104
+CAT2025-314,Punjab,Ludhiana,Partner Institute,Guru Nanak Dev Engineering College - Lab 1,"Gill Park, Gill Road",141006
+CAT2025-315,Punjab,Ludhiana,Partner Institute,Guru Nanak Dev Engineering College - Lab 2,"Gill Park, Gill Road",141006
+CAT2025-316,Punjab,Jalandhar,Partner Institute,DAV Institute of Engineering & Technology - Lab 1,Kabir Nagar,144008
+CAT2025-317,Punjab,Jalandhar,Partner Institute,DAV Institute of Engineering & Technology - Lab 2,Kabir Nagar,144008
+CAT2025-318,Punjab,Amritsar,Partner Institute,Global Group of Institutes - Lab 1,Amritsar-Jammu Highway,143501
+CAT2025-319,Punjab,Amritsar,Partner Institute,Global Group of Institutes - Lab 2,Amritsar-Jammu Highway,143501
+CAT2025-320,Punjab,Patiala,Partner Institute,Thapar Institute Testing Centre,Bhadson Road,147004
+CAT2025-321,Punjab,Bathinda,Partner Institute,Giani Zail Singh Campus College of Engg,Dabwali Road,151001
+CAT2025-322,Haryana,Hisar,Partner Institute,OM Institute of Technology & Management - Lab 1,"NH-52, Juglan",125001
+CAT2025-323,Haryana,Hisar,Partner Institute,OM Institute of Technology & Management - Lab 2,"NH-52, Juglan",125001
+CAT2025-324,Haryana,Ambala,Partner Institute,M.M. Engineering College,Mullana,133207
+CAT2025-325,Haryana,Kurukshetra,Partner Institute,Haryana Engineering College,Jagadhri Road,135001
+CAT2025-326,Uttarakhand,Dehradun,Partner Institute,Tula's Institute - Lab 1,"Dhoolkot, Chakrata Road",248011
+CAT2025-327,Uttarakhand,Dehradun,Partner Institute,Tula's Institute - Lab 2,"Dhoolkot, Chakrata Road",248011
+CAT2025-328,Uttarakhand,Roorkee,Partner Institute,Phonics Group of Institutions,Roorkee-Dehradun Highway,247667
+CAT2025-329,Uttarakhand,Haldwani,Partner Institute,Amrapali Institute of Technology,"Siksha Nagar, Lamachaur",263139
+CAT2025-330,Himachal Pradesh,Shimla,Partner Institute,UIIT Himachal Pradesh University,Summer Hill,171005
+CAT2025-331,Himachal Pradesh,Mandi / Hamirpur,Partner Institute,Green Hills Engineering College,"Kumarhatti, Solan",173229
+CAT2025-332,Jammu & Kashmir,Jammu,Partner Institute,Model Institute of Engineering and Tech (MIET) - Lab 1,Kot Bhalwal,181122
+CAT2025-333,Jammu & Kashmir,Jammu,Partner Institute,Model Institute of Engineering and Tech (MIET) - Lab 2,Kot Bhalwal,181122
+CAT2025-334,Jammu & Kashmir,Srinagar,Partner Institute,SSM College of Engineering - Lab 1,"Diver Parihaspora, Pattan",193121
+CAT2025-335,Jammu & Kashmir,Srinagar,Partner Institute,SSM College of Engineering - Lab 2,"Diver Parihaspora, Pattan",193121
+CAT2025-336,Ladakh,Leh,Partner Institute,Eliezer Joldan Memorial College Lab,Leh Main Campus,194101
+CAT2025-337,Gujarat,Ahmedabad,TCS iON Digital Zone,iON Digital Zone Bopal - Lab 1,"Hallmark Infotech, Sterling City, Bopal",380058
+CAT2025-338,Gujarat,Ahmedabad,TCS iON Digital Zone,iON Digital Zone Bopal - Lab 2,"Hallmark Infotech, Sterling City, Bopal",380058
+CAT2025-339,Gujarat,Ahmedabad,TCS iON Digital Zone,iON Digital Zone Bopal - Lab 3,"Hallmark Infotech, Sterling City, Bopal",380058
+CAT2025-340,Gujarat,Ahmedabad,TCS iON Digital Zone,iON Digital Zone Odhav - Lab 1,"S.P. Ring Road, Odhav",382415
+CAT2025-341,Gujarat,Ahmedabad,TCS iON Digital Zone,iON Digital Zone Odhav - Lab 2,"S.P. Ring Road, Odhav",382415
+CAT2025-342,Gujarat,Ahmedabad,TCS iON Digital Zone,iON Digital Zone Vastral - Lab 1,"Near Ring Road Circle, Vastral",382418
+CAT2025-343,Gujarat,Ahmedabad,TCS iON Digital Zone,iON Digital Zone Vastral - Lab 2,"Near Ring Road Circle, Vastral",382418
+CAT2025-344,Gujarat,Gandhinagar,TCS iON Digital Zone,iON Digital Zone Sector 26 - Lab 1,GIDC Electronics Estate,382028
+CAT2025-345,Gujarat,Gandhinagar,TCS iON Digital Zone,iON Digital Zone Sector 26 - Lab 2,GIDC Electronics Estate,382028
+CAT2025-346,Gujarat,Surat,TCS iON Digital Zone,iON Digital Zone Platinum Plaza - Lab 1,"Unn, Udhna-Sachin BRTS Road",394210
+CAT2025-347,Gujarat,Surat,TCS iON Digital Zone,iON Digital Zone Platinum Plaza - Lab 2,"Unn, Udhna-Sachin BRTS Road",394210
+CAT2025-348,Gujarat,Surat,TCS iON Digital Zone,iON Digital Zone Platinum Plaza - Lab 3,"Unn, Udhna-Sachin BRTS Road",394210
+CAT2025-349,Gujarat,Surat,Partner Institute,CK Pithawalla College of Engineering - Lab 1,Near Malvan Mandir,395007
+CAT2025-350,Gujarat,Surat,Partner Institute,CK Pithawalla College of Engineering - Lab 2,Near Malvan Mandir,395007
+CAT2025-351,Gujarat,Vadodara,TCS iON Digital Zone,iON Digital Zone Gotri - Lab 1,"Ananta Trendz, Narayan Garden Road",391101
+CAT2025-352,Gujarat,Vadodara,TCS iON Digital Zone,iON Digital Zone Gotri - Lab 2,"Ananta Trendz, Narayan Garden Road",391101
+CAT2025-353,Gujarat,Vadodara,Partner Institute,Parul University Computer Centre - Lab 1,"PO Limda, Waghodia",391760
+CAT2025-354,Gujarat,Vadodara,Partner Institute,Parul University Computer Centre - Lab 2,"PO Limda, Waghodia",391760
+CAT2025-355,Gujarat,Rajkot,Partner Institute,Marwadi University Campus - Lab 1,Rajkot-Morbi Highway,360003
+CAT2025-356,Gujarat,Rajkot,Partner Institute,Marwadi University Campus - Lab 2,Rajkot-Morbi Highway,360003
+CAT2025-357,Gujarat,Mehsana,TCS iON Digital Zone,iON Digital Zone Mehsana,Manav Ashram,384001
+CAT2025-358,Gujarat,Anand,Partner Institute,GH Patel College of Engineering & Tech,"Bakrol Road, Vallabh Vidyanagar",388120
+CAT2025-359,Gujarat,Vapi / Valsad,Partner Institute,RNG Patel Institute of Technology,Bardoli-Navsari Road,394601
+CAT2025-360,Madhya Pradesh,Indore,TCS iON Digital Zone,iON Digital Zone IPS Academy - Lab 1,"Knowledge Village, Rajendra Nagar, AB Road",452012
+CAT2025-361,Madhya Pradesh,Indore,TCS iON Digital Zone,iON Digital Zone IPS Academy - Lab 2,"Knowledge Village, Rajendra Nagar, AB Road",452012
+CAT2025-362,Madhya Pradesh,Indore,TCS iON Digital Zone,iON Digital Zone IPS Academy - Lab 3,"Knowledge Village, Rajendra Nagar, AB Road",452012
+CAT2025-363,Madhya Pradesh,Indore,TCS iON Digital Zone,The GVM School Old Campus iDZ - Lab 1,"132 Palsikar Colony, Near Gole Bagicha",452007
+CAT2025-364,Madhya Pradesh,Indore,TCS iON Digital Zone,The GVM School Old Campus iDZ - Lab 2,"132 Palsikar Colony, Near Gole Bagicha",452007
+CAT2025-365,Madhya Pradesh,Indore,Partner Institute,Acropolis Institute of Tech & Research - Lab 1,"Bypass Road, Manglia",453771
+CAT2025-366,Madhya Pradesh,Indore,Partner Institute,Acropolis Institute of Tech & Research - Lab 2,"Bypass Road, Manglia",453771
+CAT2025-367,Madhya Pradesh,Bhopal,TCS iON Digital Zone,iON Digital Zone Radharaman - Lab 1,"Fatehpur Dobra, Bhadbhada Road",462002
+CAT2025-368,Madhya Pradesh,Bhopal,TCS iON Digital Zone,iON Digital Zone Radharaman - Lab 2,"Fatehpur Dobra, Bhadbhada Road",462002
+CAT2025-369,Madhya Pradesh,Bhopal,Partner Institute,Sagar Institute of Research & Tech (SIRT) - Lab 1,Ayodhya Bypass Road,462041
+CAT2025-370,Madhya Pradesh,Bhopal,Partner Institute,Sagar Institute of Research & Tech (SIRT) - Lab 2,Ayodhya Bypass Road,462041
+CAT2025-371,Madhya Pradesh,Gwalior,Partner Institute,Vikrant Institute of Technology and Mgmt - Lab 1,Chittora Road,474006
+CAT2025-372,Madhya Pradesh,Gwalior,Partner Institute,Vikrant Institute of Technology and Mgmt - Lab 2,Chittora Road,474006
+CAT2025-373,Madhya Pradesh,Jabalpur,Partner Institute,Gyan Ganga Institute of Tech & Sciences - Lab 1,"Tilwara Ghat, Bhedaghat Crossing",482003
+CAT2025-374,Madhya Pradesh,Jabalpur,Partner Institute,Gyan Ganga Institute of Tech & Sciences - Lab 2,"Tilwara Ghat, Bhedaghat Crossing",482003
+CAT2025-375,Madhya Pradesh,Satna,TCS iON Digital Zone,iON Digital Zone Satna,"Karhi Road, Amoudha",485001
+CAT2025-376,Madhya Pradesh,Ujjain,Partner Institute,Mahakal Institute of Technology,"Behind Air Strip, Dewas Road",456006
+CAT2025-377,Madhya Pradesh,Sagar,Partner Institute,BTIRT Sagar Campus,"NH-26, Narsinghpur Road",470002
+CAT2025-378,Chhattisgarh,Bhilai / Durg,TCS iON Digital Zone,iON Digital Zone Parthivi College - Lab 1,"Sirsakala, Bhilai-3",490021
+CAT2025-379,Chhattisgarh,Bhilai / Durg,TCS iON Digital Zone,iON Digital Zone Parthivi College - Lab 2,"Sirsakala, Bhilai-3",490021
+CAT2025-380,Chhattisgarh,Bhilai / Durg,Partner Institute,Sanjay Rungta Group of Colleges - Lab 1,Kohka-Kurud Road,490024
+CAT2025-381,Chhattisgarh,Bhilai / Durg,Partner Institute,Sanjay Rungta Group of Colleges - Lab 2,Kohka-Kurud Road,490024
+CAT2025-382,Chhattisgarh,Raipur,TCS iON Digital Zone,iON Digital Zone Sarona - Lab 1,Parthivi Province Commercial Complex,492099
+CAT2025-383,Chhattisgarh,Raipur,TCS iON Digital Zone,iON Digital Zone Sarona - Lab 2,Parthivi Province Commercial Complex,492099
+CAT2025-384,Chhattisgarh,Bilaspur,TCS iON Digital Zone,iON Digital Zone Bodri,"LCIT Campus, Near High Court",495220
+CAT2025-385,Dadra & Nagar Haveli,Silvassa,Partner Institute,"SSR College of Arts, Commerce & Science",Sayli Road,396230
+CAT2025-386,Andaman & Nicobar,Port Blair,Partner Institute,Dr. B. R. Ambedkar Institute of Technology,Pahargaon,744103
+CAT2025-387,Lakshadweep,Kavaratti,Partner Institute,Government Senior Secondary School Lab,Main Island Campus,682555
