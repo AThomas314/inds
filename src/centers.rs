@@ -7,7 +7,7 @@ use utils::*;
 static INPUT_PATH: &str = "centers.csv";
 static OUTPUT_PATH: &str = "centers_coords.csv";
 static PINCODE: &str = "Pincode";
-static DATABASE_URL: &str = "postgres://nominatim@localhost/nominatim";
+
 static LAT: &str = "Latitude";
 static LON: &str = "Longitude";
 
@@ -25,7 +25,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     }
     let mut df = create_dataframe(pins, lats, lons)?
         .lazy()
-        .filter(col(LAT).gt(lit(0.0)))
+        .filter(col(LAT).neq(lit(0.0)))
         .collect()?;
     let mut file = File::create(OUTPUT_PATH)?;
     write_csv(&mut file, &mut df)?;
@@ -50,27 +50,6 @@ fn preprocess_centers(lf: LazyFrame) -> LazyFrame {
     lf.select([col(PINCODE)])
         .lazy()
         .unique(None, UniqueKeepStrategy::Any)
-}
-
-async fn get_pincode_coords(
-    pool: &sqlx::PgPool,
-
-    pincode: i64,
-    lats: &mut MutablePrimitiveArray<f64>,
-    lons: &mut MutablePrimitiveArray<f64>,
-) {
-    let (lat, lon): (f64, f64) = sqlx::query_as(
-        "SELECT ST_Y(ST_Centroid(geometry)), ST_X(ST_Centroid(geometry))
-             FROM location_postcodes
-             WHERE postcode LIKE $1",
-    )
-    .bind(pincode.to_string())
-    .fetch_one(pool)
-    .await
-    .unwrap_or_else(|_| (0.0, 0.0));
-
-    lats.push(Some(lat));
-    lons.push(Some(lon))
 }
 
 fn create_dataframe(
