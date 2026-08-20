@@ -6,8 +6,6 @@ mod utils;
 use std::fs::File;
 use utils::*;
 static INPUT_PATH: &str = "consolidated_pincode_census.csv"; //https://www.kaggle.com/datasets/karthikeyanbalakumar/pincode-district-census-data-for-control-variables
-static DISTRICTWISE_PERCENTAGE_PATH: &str = "district_wise_percentage.csv";
-static LATITUDE_LONGITUDE_PATH: &str = "latitude_longitude.csv";
 static DISTRICT: &str = "District";
 static PERSONS: &str = "Persons";
 static PINCODE: &str = "pincode";
@@ -79,6 +77,10 @@ fn districtwise_percentage(lf: LazyFrame) -> LazyFrame {
                 .cast(Literal(Float64))
                 .div(col(PERSONS).sum())
                 .alias(PROPORTION),
-        );
+        )
+        .drop(Selector::ByName {
+            names: Arc::new([PERSONS.into()]),
+            strict: true,
+        });
     lf
 }

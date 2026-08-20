@@ -19,3 +19,7 @@ path = "src/centers.rs"
 [[bin]]
 name = "populations"
 path = "src/populations.rs"
+
+[[bin]]
+name = "simulation"
+path = "src/optim.rs"

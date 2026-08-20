@@ -1,5 +1,5 @@
 use polars::prelude::*;
-use polars_arrow::array::{MutablePrimitiveArray, PrimitiveArray};
+use polars_arrow::array::{BinaryViewArrayGeneric, MutablePrimitiveArray, PrimitiveArray};
 use sqlx::*;
 use std::fs::File;
 mod utils;
@@ -13,7 +13,7 @@ static LON: &str = "Longitude";
 
 #[tokio::main]
 async fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let pins: PrimitiveArray<i64> = load_center_pins()?;
+    let (pins, cities): (PrimitiveArray<i64>, BinaryViewArrayGeneric<str>) = load_center_pins()?;
     let pool = PgPool::connect(&DATABASE_URL).await?;
 
     let mut lats = MutablePrimitiveArray::with_capacity(pins.len());
@@ -23,7 +23,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
             get_pincode_coords(&pool, pincode, &mut lats, &mut lons).await;
         }
     }
-    let mut df = create_dataframe(pins, lats, lons)?
+
+    let mut df = create_dataframe(pins, cities, lats, lons)?
         .lazy()
         .filter(col(LAT).neq(lit(0.0)))
         .collect()?;
@@ -32,7 +33,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
     Ok(())
 }
 
-fn load_center_pins() -> Result<PrimitiveArray<i64>, PolarsError> {
+fn load_center_pins() -> Result<(PrimitiveArray<i64>, BinaryViewArrayGeneric<str>), PolarsError> {
     let lf = scan_csv(INPUT_PATH)?;
     let lf = preprocess_centers(lf);
     let df = lf.collect()?;
@@ -43,17 +44,26 @@ fn load_center_pins() -> Result<PrimitiveArray<i64>, PolarsError> {
         .next()
         .unwrap()
         .to_owned();
-    Ok(pins)
+    let cities = df
+        .column(CITY)?
+        .str()?
+        .downcast_iter()
+        .next()
+        .unwrap()
+        .to_owned();
+
+    Ok((pins, cities))
 }
 
 fn preprocess_centers(lf: LazyFrame) -> LazyFrame {
-    lf.select([col(PINCODE)])
+    lf.select([col(PINCODE), col(CITY)])
         .lazy()
         .unique(None, UniqueKeepStrategy::Any)
 }
 
 fn create_dataframe(
     pins: PrimitiveArray<i64>,
+    cities: BinaryViewArrayGeneric<str>,
     lats: MutablePrimitiveArray<f64>,
     lons: MutablePrimitiveArray<f64>,
 ) -> Result<DataFrame, PolarsError> {
@@ -61,6 +71,7 @@ fn create_dataframe(
         pins.len(),
         vec![
             Series::from_array(PINCODE.into(), pins).into_column(),
+            Series::from_array(CITY.into(), cities).into_column(),
             Series::from_array(LAT.into(), PrimitiveArray::from(lats)).into_column(),
             Series::from_array(LON.into(), PrimitiveArray::from(lons)).into_column(),
         ],

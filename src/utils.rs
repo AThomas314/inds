@@ -5,7 +5,11 @@ use std::fs::File;
 pub static DATABASE_URL: &str = "postgres://nominatim@localhost/nominatim"; //Using india-latest.osm.pbf. 13/08/2026
 pub static LAT: &str = "Latitude";
 pub static LON: &str = "Longitude";
-
+pub static DISTRICTWISE_PERCENTAGE_PATH: &str = "district_wise_percentage.csv";
+pub static LATITUDE_LONGITUDE_PATH: &str = "latitude_longitude.csv";
+pub static DISTRICT: &str = "District";
+pub static PROPORTION: &str = "Proportion";
+pub static CITY: &str = "City";
 pub fn scan_csv(path: &str) -> Result<LazyFrame, PolarsError> {
     LazyCsvReader::new(path.into()).finish()
 }
